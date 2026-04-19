@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Al Masrah Kitchen Equipment</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {"outline":"#74777e","on-error-container":"#93000a","tertiary-fixed-dim":"#95ccfc","background":"#f8f9ff","on-secondary":"#ffffff","on-background":"#021d33","on-tertiary-container":"#5d95c2","secondary-fixed-dim":"#b9c8dd","primary-fixed-dim":"#b0c9e8","error":"#ba1a1a","surface-dim":"#c5dcfb","tertiary-container":"#002b44","surface-container-lowest":"#ffffff","primary":"#00152a","tertiary-fixed":"#cce5ff","primary-container":"#102a43","inverse-on-surface":"#e9f1ff","on-primary-fixed-variant":"#314863","surface-bright":"#f8f9ff","on-secondary-container":"#586578","on-tertiary-fixed":"#001e31","tertiary":"#001625","on-error":"#ffffff","inverse-surface":"#1a324a","on-secondary-fixed":"#0e1c2c","on-tertiary-fixed-variant":"#004b72","surface-tint":"#49607c","outline-variant":"#c3c6ce","surface-variant":"#d0e4ff","on-primary-fixed":"#011d35","secondary-container":"#d5e4fa","surface-container":"#e4efff","surface-container-highest":"#d0e4ff","primary-fixed":"#d1e4ff","on-secondary-fixed-variant":"#3a4859","on-surface":"#021d33","on-primary-container":"#7a92b0","surface-container-high":"#dae9ff","error-container":"#ffdad6","inverse-primary":"#b0c9e8","on-primary":"#ffffff","secondary-fixed":"#d5e4fa","surface-container-low":"#eef4ff","on-surface-variant":"#43474d","secondary":"#525f72","on-tertiary":"#ffffff","surface":"#f8f9ff"},
+        "borderRadius": {"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},
+        "fontFamily": {"headline":["Manrope"],"body":["Inter"],"label":["Inter"]}
+      }
+    }
+  }
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+  .metal-shine { background: linear-gradient(135deg, #00152a 0%, #102a43 100%); }
+  @keyframes pulse-green { 0% { transform:scale(1); box-shadow:0 0 0 0 rgba(34,197,94,.7); } 70% { transform:scale(1.05); box-shadow:0 0 0 10px rgba(34,197,94,0); } 100% { transform:scale(1); box-shadow:0 0 0 0 rgba(34,197,94,0); } }
+  .animate-pulse-green { animation: pulse-green 2s infinite; }
+  #mobile-menu { display:none; }
+  #mobile-menu.open { display:flex; }
+</style>
+</head>
+<body class="bg-background text-on-background font-body">
+
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#f8f9ff]/80 backdrop-blur-xl shadow-[0px_24px_48px_rgba(2,29,51,0.06)]">
+  <nav class="flex items-center justify-between px-8 py-5 max-w-[1440px] mx-auto">
+    <a href="index.html" class="text-2xl font-black tracking-tighter text-[#00152a] font-headline">Al Masrah</a>
+    <div class="hidden md:flex items-center space-x-8">
+      <a class="text-[#43474d] hover:text-[#00152a] transition-colors font-headline font-bold tracking-tight" href="index.html">Home</a>
+      <a class="text-[#00152a] border-b-2 border-[#00152a] pb-1 font-headline font-bold tracking-tight" href="about.html">About Us</a>
+      <a class="text-[#43474d] hover:text-[#00152a] transition-colors font-headline font-bold tracking-tight" href="services.html">Services</a>
+      <a class="text-[#43474d] hover:text-[#00152a] transition-colors font-headline font-bold tracking-tight" href="portfolio.html">Portfolio</a>
+      <a class="text-[#43474d] hover:text-[#00152a] transition-colors font-headline font-bold tracking-tight" href="contact.html">Contact Us</a>
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="contact.html" class="bg-primary text-on-primary px-6 py-2.5 rounded hover:opacity-90 transition-all scale-95 active:scale-90 font-headline font-bold text-sm hidden md:inline-flex">Request Quote</a>
+      <button class="md:hidden flex flex-col gap-1.5 p-2" onclick="document.getElementById('mobile-menu').classList.toggle('open')">
+        <span class="block w-6 h-0.5 bg-primary"></span>
+        <span class="block w-6 h-0.5 bg-primary"></span>
+        <span class="block w-6 h-0.5 bg-primary"></span>
+      </button>
+    </div>
+  </nav>
+  <div id="mobile-menu" class="flex-col px-8 pb-6 gap-4 bg-[#f8f9ff] font-headline font-bold">
+    <a class="text-[#43474d] py-2 block border-b border-outline-variant/20" href="index.html">Home</a>
+    <a class="text-[#00152a] py-2 block border-b border-outline-variant/20" href="about.html">About Us</a>
+    <a class="text-[#43474d] py-2 block border-b border-outline-variant/20" href="services.html">Services</a>
+    <a class="text-[#43474d] py-2 block border-b border-outline-variant/20" href="portfolio.html">Portfolio</a>
+    <a class="text-[#43474d] py-2 block border-b border-outline-variant/20" href="contact.html">Contact Us</a>
+  </div>
+</header>
+
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[716px] flex items-center overflow-hidden bg-primary">
+  <div class="absolute inset-0 opacity-40">
+    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQQOScBmr-_m4QT0KkYWES22deXWH4kDQyx77XXwTxeUigl8E1b2uGTlp-EvK-4UqjNM6p_qPLCLVa8X7bFa64MoOM3h-srXdDXvfF0nFe1Ce-reN-RkVxApyPzuXPa97w64K4wiiLcp7IPFqCMMWFsgey-xWQ4Dj9TIyYRXQO6XByJ55nHZZhmUeO-YaNEoyBsEQizL1kJaYHfK8Alc9p9IgLofixR6D-vtewtPNySxFAnKJUVDcQW9FJcsrokjnP_wSh8OURINqC" alt="About Us Hero"/>
+  </div>
+  <div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/80 to-transparent"></div>
+  <div class="relative z-10 max-w-[1440px] mx-auto px-12 w-full">
+    <div class="max-w-3xl">
+      <span class="inline-block px-4 py-1 mb-6 rounded-full bg-surface-container-high text-primary font-bold text-xs tracking-widest uppercase">Established 2014</span>
+      <h1 class="text-6xl md:text-8xl font-black font-headline text-on-primary tracking-tighter mb-8 leading-[0.9]">
+        Precision <br/><span class="text-primary-fixed-dim">Fabrication.</span>
+      </h1>
+      <p class="text-xl text-on-primary-container max-w-xl font-medium leading-relaxed">Al Masrah Kitchen Equipment LLC: Crafting the backbone of Abu Dhabi's professional culinary spaces with industrial mastery.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Our Story -->
+<section class="py-24 bg-surface">
+  <div class="max-w-[1440px] mx-auto px-12 grid grid-cols-1 md:grid-cols-2 gap-24 items-start">
+    <div class="space-y-8">
+      <div class="flex items-center gap-4">
+        <div class="h-[2px] w-12 bg-primary"></div>
+        <span class="font-headline font-bold tracking-widest text-on-surface-variant uppercase text-sm">The Industrial Atelier</span>
+      </div>
+      <h2 class="text-5xl font-extrabold font-headline leading-tight tracking-tight">Professional Fabrication &amp; Installation in Musaffah</h2>
+      <p class="text-lg text-on-surface-variant leading-relaxed">Based in the heart of Musaffah, Abu Dhabi, AL MASRAH KITCHEN EQUIPMENT LLC has been a cornerstone of commercial kitchen excellence since 2014. We specialize in the complete lifecycle of professional culinary environments—from initial fabrication to precision installation.</p>
+      <p class="text-lg text-on-surface-variant leading-relaxed">Our facility is an atelier of metalwork, where technical engineering meets high-end craftsmanship. We understand that a kitchen is more than a room; it's a high-performance machine that requires uncompromising durability.</p>
+    </div>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden translate-y-12">
+        <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA52lyprusEC53iFj7HNyWmh09kQxsRh9APMLZUvR8_cTWyUOqxSi95yg15VX9NZ5H7LBfzH3PC_8KDJR1pJGWRWFIKLT6a-AHX_hWLioC13_VH3IfqTtkNB5R1RCNeki4yNGkvUoTnnJP5a6HGpzysh4PcQ6LfQZxbb_wFalpNPECNkyUB0ORFXS9DGzSfqgmU1IIxj3YwLdhLUHg3mtxiYSRrQFJpdnxUPAJEuBkXrQbFKnMKD3ArIBs24O3AevEPsUAy6GmMhnGy" alt="Fabrication"/>
+      </div>
+      <div class="aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden">
+        <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjf1y3wtkg_6KvNRQX5_fJ24yGVC9y-SjEiwEbs5UsJVIlq8i9jlQD_rtVroVDjd-h-KP59ZNaLCXoQWnwvYyKvDNJvGHsigLjf4QX96GNY61GZQAPLIwrtRc4_BxAcJHYsXQzyXMzZ79RnglpYsdAZ79o9gWsQNyRakWrr6Pp_uoIOJ4cv6HZ5GSVazwEBdzCfJyf9qiEnRwIMpQV6r7J2mF_ooM58UoM42r1HmqwIIDrdQ99rJ9Disv7IgrcoE5LEj6apoAhU7jV" alt="Engineering"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Technical Specialties -->
+<section class="py-24 bg-surface-container-low">
+  <div class="max-w-[1440px] mx-auto px-12">
+    <div class="mb-16 text-center">
+      <h2 class="text-4xl font-black font-headline tracking-tighter mb-4">The Al Masrah Standard</h2>
+      <p class="text-on-surface-variant max-w-2xl mx-auto">Engineered to withstand the intense demands of high-volume commercial cooking environments.</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div class="col-span-1 md:col-span-2 bg-surface-container-lowest p-12 relative overflow-hidden flex flex-col justify-end min-h-[400px]">
+        <div class="absolute top-0 right-0 w-1/2 h-full opacity-10 grayscale">
+          <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD76O3A7rmNltsUIyGdz1jgU3DctlOaSLfrecl1FCmGRRgBh3moGlKSHqgVkVQsWnMsm7q-lD8kowkrA62xT0867nzP28fD4LpQ5H60WVKrTh994XSHnFjuLSmjQgvIJy1sod89uSSNS5PFB_IE8_VPTFel28xZdOlFQ7-zcKWtJxmiBORBerdItUkrxoNVrGJNodrsRq2gQRf7phCj8Rl1rm5F4H9Xicwy4QfS2qv-pHj1jPIGVX7-4hgpGlI3LMhyKsTE9JP7uQpU" alt="Hood Fabrication"/>
+        </div>
+        <div class="relative z-10">
+          <span class="material-symbols-outlined text-4xl text-primary mb-6">airwave</span>
+          <h3 class="text-3xl font-bold font-headline mb-4">Hood &amp; Chimney Fabrication</h3>
+          <p class="text-on-surface-variant max-w-md">Custom-engineered extraction systems designed for maximum airflow efficiency and heat regulation in industrial kitchens.</p>
+        </div>
+        <div class="absolute left-0 top-0 h-full w-1 bg-primary"></div>
+      </div>
+      <div class="bg-primary text-on-primary p-12 flex flex-col justify-between">
+        <div>
+          <span class="material-symbols-outlined text-4xl text-primary-fixed-dim mb-6">shield</span>
+          <h3 class="text-2xl font-bold font-headline mb-4">316 Grade Excellence</h3>
+        </div>
+        <p class="text-on-primary-container text-sm leading-relaxed">We utilize premium 316 Grade Stainless Steel for superior rust-resistance and anti-corrosive properties, ensuring your equipment lasts decades in harsh kitchen environments.</p>
+      </div>
+      <div class="bg-surface-container-highest p-12 flex flex-col justify-between">
+        <span class="material-symbols-outlined text-4xl text-primary mb-6">architecture</span>
+        <div>
+          <h3 class="text-2xl font-bold font-headline mb-2">Custom Fitting</h3>
+          <p class="text-on-surface-variant text-sm">Bespoke fabrication tailored exactly to your floor plan and workflow requirements.</p>
+        </div>
+      </div>
+      <div class="col-span-1 md:col-span-2 bg-surface-container-lowest p-12 relative overflow-hidden flex items-center gap-12">
+        <div class="w-1/3 aspect-square bg-surface-container-low rounded p-8 flex items-center justify-center">
+          <span class="material-symbols-outlined text-7xl text-primary opacity-20">verified</span>
+        </div>
+        <div>
+          <h3 class="text-3xl font-bold font-headline mb-4">Trust Since 2014</h3>
+          <p class="text-on-surface-variant leading-relaxed">Over a decade of serving the UAE's hospitality sector. Our reputation is built on the precision of our welds and the reliability of our after-sales service.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-32 bg-surface">
+  <div class="max-w-[1200px] mx-auto px-12 text-center">
+    <div class="inline-block p-1 bg-surface-container-high rounded-lg mb-8">
+      <div class="px-6 py-2 bg-surface-container-lowest rounded border border-outline-variant/10">
+        <span class="text-sm font-bold tracking-widest text-primary uppercase">Ready to Build Your Workspace?</span>
+      </div>
+    </div>
+    <h2 class="text-5xl md:text-7xl font-black font-headline tracking-tighter mb-12">Let's Engineer Your Vision.</h2>
+    <div class="flex flex-col md:flex-row gap-6 justify-center items-center">
+      <a href="contact.html" class="bg-primary text-on-primary px-10 py-5 rounded-lg font-headline font-bold text-lg hover:shadow-2xl transition-all hover:-translate-y-1">Start Your Project</a>
+      <a href="portfolio.html" class="border-2 border-primary text-primary px-10 py-5 rounded-lg font-headline font-bold text-lg hover:bg-primary hover:text-on-primary transition-all">View Our Portfolio</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-[#00152a] text-[#ffffff] font-body text-sm leading-relaxed pt-16 pb-8 border-t border-[#102a43]">
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 max-w-[1440px] mx-auto">
+    <div><div class="text-xl font-bold opacity-90 mb-6">Al Masrah</div><p class="text-[#c3c6ce] mb-6">The Industrial Atelier for professional kitchen solutions. Excellence forged in stainless steel.</p></div>
+    <div>
+      <h4 class="font-bold mb-6 uppercase tracking-widest text-xs">Locations</h4>
+      <ul class="space-y-4"><li class="text-[#c3c6ce] hover:text-white cursor-pointer">Musaffah (HQ)</li><li class="text-[#c3c6ce] hover:text-white cursor-pointer">Abu Dhabi</li><li class="text-[#c3c6ce] hover:text-white cursor-pointer">Dubai</li></ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-6 uppercase tracking-widest text-xs">Expansion</h4>
+      <ul class="space-y-4"><li class="text-[#c3c6ce] hover:text-white cursor-pointer">Sharjah</li><li class="text-[#c3c6ce] hover:text-white cursor-pointer">Ajman</li><li class="text-[#c3c6ce] hover:text-white cursor-pointer">Um Al Quwain</li></ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-6 uppercase tracking-widest text-xs">Contact</h4>
+      <p class="text-[#c3c6ce] mb-4">Industrial Area, Musaffah, Abu Dhabi, UAE</p>
+      <p class="text-[#ffffff] font-semibold underline underline-offset-4">info@almasrah.ae</p>
+    </div>
+  </div>
+  <div class="max-w-[1440px] mx-auto px-12 mt-16 pt-8 border-t border-[#102a43]/30 flex flex-col md:flex-row justify-between items-center opacity-60">
+    <p>© 2024 Al Masrah Kitchen Equipment. The Industrial Atelier.</p>
+    <div class="flex gap-8 mt-4 md:mt-0"><a class="hover:text-white" href="#">Privacy Policy</a><a class="hover:text-white" href="#">Terms of Service</a></div>
+  </div>
+</footer>
+
+<a aria-label="Chat on WhatsApp" class="fixed bottom-8 right-8 z-[100] bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:bg-[#128C7E] transition-all hover:-translate-y-1 active:scale-90 animate-pulse-green" href="https://wa.me/971522537224" target="_blank">
+  <svg class="w-9 h-9" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+</body>
+</html>
